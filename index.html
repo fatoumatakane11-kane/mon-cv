@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Librairie d’icônes Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="brand"> <img src="image/FK.png" alt="FK" width="10%" height="11%"></div>
+            <div class="nav-links">
+                <a href="#accueil"><i class="fas fa-home"></i> Accueil</a>
+                <a href="#a-propos"><i class="fas fa-user"></i> À propos</a>
+                <a href="#projets"><i class="fas fa-briefcase"></i> Projets</a>
+                <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Accueil -->
+        <section id="accueil" class="container">
+            <div class="intro">
+                <h1><i class="fas fa-laptop-code"></i> FATOUMATA KANE</h1>
+                <p class="lead"> "Développeuse Web particuliérement en <b>HTML</b> et <b>CSS</b>"</p>
+                <p>Je conçois des interfaces propres, accessibles et responsives.</p>
+                <p>J'aime faire des sites web.</p>
+                <div class="cta">
+                    <a class="primary" href="#projets"><i class="fas fa-folder-open"></i> Mes projets</a>
+                    <a class="btn" href="#contact"><i class="fas fa-paper-plane"></i> Contact</a>
+                </div>
+            </div>
+            <div class="photo">
+                <img src="image/fkane.jpeg" alt="ma photo">
+            </div>
+        </section>
+
+        <!-- À propos -->
+        <section id="a-propos" class="container">
+            <h2><i class="fas fa-user-circle"></i> À propos de moi</h2>
+            <div class="about">
+                <div>
+                    <p>je suis une étudiante en licence 1 en informatique développement d'application à <b>UNCHK</b></p>
+
+                    <p>Je suis une développeuse débutante, passionnée par le web. J'apprends HTML et CSS pour créer des
+                        sites.</p>
+                        <br> <br>
+                    <h3><i class="fas fa-cogs"></i> Compétences</h3>
+                    <div class="icones">
+                        <div class="skill"><i class="fab fa-html5"></i> HTML</div>
+                        <div class="skill"><i class="fab fa-css3-alt"></i> CSS</div>
+                        <div class="skill"><i class="fas fa-mobile-alt"></i> Responsive</div>
+                        <div class="skill"><i class="fab fa-github"></i> GitHub</div>
+                    </div>
+                </div>
+                <br> <br>
+                <aside>
+                    <h3><i class="fas fa-info-circle"></i> Résumé</h3>
+                    <p class="muted"><i class="fas fa-graduation-cap"></i> Formation : crée des sites web</p>
+                    <p class="muted"><i class="fas fa-language"></i> Langues : Français, Anglais</p>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Projets -->
+        <section id="projets" class="container">
+            <h2><i class="fas fa-briefcase"></i> Mes projets</h2>
+            <div class="projects-grid">
+                <article class="card">
+                    <div class="project-img">
+                        <img src="image/agro.png" alt="">
+                    </div>
+                    <h3><i class="fas fa-desktop"></i> BichriAgro</h3>
+                    <p class="muted">Site qui a pour but favoriser l'agriculture.</p>
+                    <a href="https://fatoumatakane11-kane.github.io/agro/" target="_blank" class="btn">BichriAgro</a>
+                </article>
+
+                <article class="card">
+                    <div class="project-img"><img src="image/logo.png" alt=""></div>
+                    <h3><i class="fas fa-tasks"></i> RESTAURANT</h3>
+                    <p class="muted">simple site pour un RESTAURANT</p>
+                    <a href="https://github.com/fatoumatakane11-kane/RESTAURANT" target="_blank"
+                        class="btn">RESTAURANT</a>
+
+
+                </article>
+                <article class="card">
+                    <div class="project-img"><img src="image/santé.png" alt=""></div>
+                    <h3><i class="fas fa-layer-group"></i> santé</h3>
+                    <p class="muted">site accésible pour tous.</p>
+                    <a href="https://fatoumatakane11-kane.github.io/maisonsant-/" target="_blank" class="btn">santé</a>
+
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="container">
+            <h2><i class="fas fa-envelope"></i> Contactez-moi</h2>
+            <form>
+                <input type="text" placeholder="Votre nom">
+                <input type="email" placeholder="Votre email">
+                <textarea placeholder="Votre message"></textarea>
+                <button class="primary"><i class="fas fa-paper-plane"></i> Envoyer</button>
+            </form>
+            <div class="socials" style="margin-top:1rem; text-align:center;">
+                <a href="https://github.com" target="_blank"><i class="fab fa-github fa-2x"></i></a>
+                <a href="https://linkedin.com" target="_blank" style="margin-left:1rem;"><i
+                        class="fab fa-linkedin fa-2x"></i></a>
+            </div>
+        </section>
+    </main>
+    <footer style="color: white;">&copy;2025 FATOUMATA KANE "Tous droits réservés"</footer>
+</body>
+</html>
